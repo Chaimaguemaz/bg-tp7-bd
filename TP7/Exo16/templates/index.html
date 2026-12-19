@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta (vu dans le slide 130) -->
+    <meta charset='UTF-8'>
+    <!-- Ici on met le titre de la page (vu dans le slide 130) -->
+    <title>TP7 Persons</title>
+    <!-- Ici on lie le fichier CSS du dossier static (vu dans le slide 21 et le slide 115) -->
+    <link rel='stylesheet' href='/static/style.css'>
+</head>
+<!-- Ici on ouvre l'element body (vu dans le slide 43) -->
+<body>
+    <!-- Ici on utilise un conteneur div (vu dans le slide 123) -->
+    <div class='conteneur'>
+        <!-- Ici on ouvre un tableau (vu dans le slide 113) -->
+        <table>
+            <!-- Ici on ouvre l'entete du tableau (vu dans le slide 118) -->
+            <thead>
+                <!-- Ici on insere une ligne (vu dans le slide 115) -->
+                <tr>
+                    <!-- Ici on insere les cellules d'entete (vu dans le slide 117) -->
+                    <th>N°</th>
+                    <!-- Ici on insere une cellule d'entete (vu dans le slide 117) -->
+                    <th>Nom</th>
+                    <!-- Ici on insere une cellule d'entete (vu dans le slide 117) -->
+                    <th>Prénom</th>
+                    <!-- Ici on insere une cellule d'entete (vu dans le slide 117) -->
+                    <th>Points</th>
+                </tr>
+            </thead>
+            <!-- Ici on ouvre le corps du tableau (vu dans le slide 118) -->
+            <tbody>
+                <!-- Ici on utilise une boucle for Jinja pour creer une ligne par personne (vu dans le slide 140) -->
+                {% for row in data %}
+                <!-- Ici on insere une ligne (vu dans le slide 115) -->
+                <tr>
+                    <!-- Ici on affiche l'id avec les doubles accolades Jinja (vu dans le slide 128) -->
+                    <td>{{ row[0] }}</td>
+                    <!-- Ici on affiche le nom (vu dans le slide 128) -->
+                    <td>{{ row[1] }}</td>
+                    <!-- Ici on affiche le prenom (vu dans le slide 128) -->
+                    <td>{{ row[2] }}</td>
+                    <!-- Ici on affiche les points (vu dans le slide 128) -->
+                    <td>{{ row[3] }}</td>
+                </tr>
+                <!-- Ici on ferme la boucle for Jinja (vu dans le slide 140) -->
+                {% endfor %}
+            </tbody>
+        </table>
+        <!-- Ici on utilise un conteneur div pour le resume (vu dans le slide 123) -->
+        <div class='resume'>
+            <!-- Ici on affiche le nombre de lignes (vu dans le slide 128) -->
+            <span>{{ lignes }} ligne(s)</span>
+            <!-- Ici on affiche le total des points (vu dans le slide 128) -->
+            <span>Total point(s)= {{ points }}</span>
+        </div>
+        <!-- Ici on utilise un conteneur div pour les boutons (vu dans le slide 123) -->
+        <div class='boutons'>
+            <!-- Ici on met un lien vers la route /dataJson (vu dans le slide 89) -->
+            <a class='btn jaune' href='/dataJson'>Console Tableau</a>
+            <!-- Ici on met un lien vers la route /formDelete (vu dans le slide 89) -->
+            <a class='btn rouge' href='/formDelete'>Supprimer</a>
+            <!-- Ici on met un lien vers la route /formUpdate (vu dans le slide 89) -->
+            <a class='btn noir' href='/formUpdate'>Modifier</a>
+            <!-- Ici on met un lien vers la route /formAdd (vu dans le slide 89) -->
+            <a class='btn vert' href='/formAdd'>Ajouter</a>
+        </div>
+    </div>
+</body>
+</html>

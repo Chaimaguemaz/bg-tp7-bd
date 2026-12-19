@@ -1,0 +1,35 @@
+<!-- Ici on declare le type du document HTML5 (vu dans le slide 137) -->
+<!DOCTYPE html>
+<!-- Ici on met l'element racine html (vu dans le slide 41) -->
+<html>
+<!-- Ici on ouvre l'element head (vu dans le slide 42) -->
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta (vu dans le slide 130) -->
+    <meta charset='UTF-8'>
+    <!-- Ici on met le titre de la page (vu dans le slide 130) -->
+    <title>Liste des personnes</title>
+</head>
+<!-- Ici on ouvre l'element body (vu dans le slide 43) -->
+<body>
+    <!-- Ici on affiche le titre Result: -->
+    <h1>Result:</h1>
+    <!-- Ici on ouvre un tableau avec une bordure de 1 (vu dans le slide 113) -->
+    <table border=1>
+        <!-- Ici on utilise une boucle for Jinja pour creer une ligne par personne (vu dans le slide 140) -->
+        {% for row in data %}
+        <!-- Ici on insere une ligne (vu dans le slide 115) -->
+        <tr>
+            <!-- Ici on affiche l'id avec les doubles accolades Jinja (vu dans le slide 128) -->
+            <td>{{ row[0] }}</td>
+            <!-- Ici on affiche le nom -->
+            <td>{{ row[1] }}</td>
+            <!-- Ici on affiche le prenom -->
+            <td>{{ row[2] }}</td>
+            <!-- Ici on affiche les points -->
+            <td>{{ row[3] }}</td>
+        </tr>
+        <!-- Ici on ferme la boucle for Jinja (vu dans le slide 140) -->
+        {% endfor %}
+    </table>
+</body>
+</html>

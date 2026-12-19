@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta -->
+    <meta charset='UTF-8'>
+    <!-- Ici on met le titre de la page -->
+    <title>Data JSON</title>
+    <!-- Ici on lie le fichier CSS du dossier static -->
+    <link rel='stylesheet' href='/static/style.css'>
+</head>
+<!-- Ici on ouvre l'element body -->
+<body>
+    <!-- Ici on affiche les donnees au format JSON avec le filtre tojson de Jinja -->
+    <pre>{{ data | tojson }}</pre>
+    <!-- Ici on met un lien Retour vers la page d'accueil -->
+    <a href='/'>Retour</a>
+</body>
+</html>

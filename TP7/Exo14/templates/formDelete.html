@@ -1,0 +1,25 @@
+<!-- Ici on declare le type du document HTML5 (vu dans le slide 137) -->
+<!DOCTYPE html>
+<!-- Ici on met l'element racine html (vu dans le slide 41) -->
+<html>
+<!-- Ici on ouvre l'element head (vu dans le slide 42) -->
+<head>
+    <!-- Ici on precise l'encodage avec la balise meta (vu dans le slide 130) -->
+    <meta charset='UTF-8'>
+    <!-- Ici on met le titre de la page (vu dans le slide 130) -->
+    <title>Supprimer une personne</title>
+</head>
+<!-- Ici on ouvre l'element body (vu dans le slide 43) -->
+<body>
+    <!-- Ici on ouvre le formulaire : action = route cible, method = POST (vu dans le slide 121, 122 et 131) -->
+    <form action='/deletePerson' method='POST'>
+        <!-- Ici on utilise un paragraphe pour un champ (vu dans le slide 62) -->
+        <p>
+            <!-- Ici on met le texte id: puis le champ de saisie avec name='valId' et id='form_id' (vu dans le slide 120 et le slide 132) -->
+            id: <input type='text' name='valId' id='form_id'>
+        </p>
+        <!-- Ici on met le bouton qui envoie le formulaire (vu dans le slide 121) -->
+        <input type='submit' value='Supprimer'>
+    </form>
+</body>
+</html>

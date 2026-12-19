@@ -1,0 +1,74 @@
+body {                               /* slide 25 */
+    font-family: Arial, sans-serif; /* slide 42 */
+    background-color: #f5f5f5;      /* slide 35 */
+}
+
+.conteneur {                       /* slide 28 */
+    width: 600px;                 /* slide 57 */
+    margin: 20px auto;            /* slide 55 */
+    background-color: white;      /* slide 35 */
+    padding: 15px;                /* slide 54 */
+}
+
+table {                          /* slide 25 */
+    width: 100%;                /* slide 57 */
+    border-collapse: collapse;  /* slide 50 */
+}
+
+th {                              /* slide 25 */
+    background-color: #0a7abf;   /* slide 35 */
+    color: white;                /* slide 34 */
+    padding: 8px;                /* slide 54 */
+}
+
+td {                                   /* slide 25 */
+    padding: 8px;                     /* slide 54 */
+    border-bottom: 1px solid #dddddd; /* slide 49 */
+}
+
+.resume {                          /* slide 28 */
+    display: flex;                 /* slide 94 */
+    justify-content: space-between; /* slide 95 */
+    background-color: #eeeeee;     /* slide 35 */
+    padding: 8px;                  /* slide 54 */
+    font-size: 14px;               /* slide 44 */
+}
+
+.boutons {              /* slide 28 */
+    text-align: right;  /* slide 45 */
+    margin-top: 10px;   /* slide 55 */
+}
+
+.btn {                              /* slide 28 */
+    display: inline-block;         /* slide 63 */
+    padding: 6px 12px;             /* slide 54 */
+    color: white;                  /* slide 34 */
+    text-decoration: none;         /* slide 39 */
+    font-weight: bold;             /* slide 40 */
+    border: none;                  /* slide 49 */
+    font-size: 14px;               /* slide 44 */
+}
+
+.btn:hover {                             /* slide 31 */
+    box-shadow: 2px 4px 8px 3px grey;   /* slide 98 */
+}
+
+.jaune {                          /* slide 28 */
+    background-color: #c8960c;   /* slide 35 */
+}
+
+.rouge {                      /* slide 28 */
+    background-color: red;   /* slide 35 */
+}
+
+.vert {                           /* slide 28 */
+    background-color: #00b300;   /* slide 35 */
+}
+
+.bleu {                           /* slide 28 */
+    background-color: #0a6ebd;   /* slide 35 */
+}
+
+.noir {                         /* slide 28 */
+    background-color: black;   /* slide 35 */
+}
